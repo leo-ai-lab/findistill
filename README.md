@@ -1,5 +1,7 @@
 # FinDistill
 
+[Payment note pilot](PILOT.md) • 100,000 synthetic cases, paired wording tests, CPU compression results and a proposed GPU protocol.
+
 How much can a payments classifier shrink before it misses rare exceptions?
 
 ## First result

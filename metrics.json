@@ -1,0 +1,828 @@
+{
+  "train": {
+    "n": 70000,
+    "sha256": "e5dc03d6cf818bd883e59042f91f4d938ec1eafd97b2fc43ce9fa9ec9d1b7d3e"
+  },
+  "dev": {
+    "n": 10000,
+    "sha256": "9f95ef6c9ae24b25bf99601f0f1c86dfed6100624bd227f1aef5cc645315b6a0",
+    "word": {
+      "scores": {
+        "matched": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6110.0
+        },
+        "pending": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 940.0
+        },
+        "overdue": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 977.0
+        },
+        "duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 514.0
+        },
+        "amount_mismatch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 462.0
+        },
+        "reversed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 520.0
+        },
+        "unknown": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 477.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10000.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10000.0
+        }
+      },
+      "order": [
+        "matched",
+        "pending",
+        "overdue",
+        "duplicate",
+        "amount_mismatch",
+        "reversed",
+        "unknown"
+      ],
+      "confusion": [
+        [
+          6110,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          940,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          977,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          514,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          462,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          520,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          477
+        ]
+      ]
+    },
+    "character": {
+      "scores": {
+        "matched": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6110.0
+        },
+        "pending": {
+          "precision": 1.0,
+          "recall": 0.9893617021276596,
+          "f1-score": 0.9946524064171123,
+          "support": 940.0
+        },
+        "overdue": {
+          "precision": 0.9898682877406282,
+          "recall": 1.0,
+          "f1-score": 0.994908350305499,
+          "support": 977.0
+        },
+        "duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 514.0
+        },
+        "amount_mismatch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 462.0
+        },
+        "reversed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 520.0
+        },
+        "unknown": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 477.0
+        },
+        "accuracy": 0.999,
+        "macro avg": {
+          "precision": 0.9985526125343754,
+          "recall": 0.9984802431610943,
+          "f1-score": 0.9985086795318016,
+          "support": 10000.0
+        },
+        "weighted avg": {
+          "precision": 0.9990101317122593,
+          "recall": 0.999,
+          "f1-score": 0.9989998720280557,
+          "support": 10000.0
+        }
+      },
+      "order": [
+        "matched",
+        "pending",
+        "overdue",
+        "duplicate",
+        "amount_mismatch",
+        "reversed",
+        "unknown"
+      ],
+      "confusion": [
+        [
+          6110,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          930,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          977,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          514,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          462,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          520,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          477
+        ]
+      ]
+    }
+  },
+  "test": {
+    "n": 10000,
+    "sha256": "5da9924c0cb97b6c99c9e4e69e8e199dfd646d9f47c31c3030c4e025872c2f9d",
+    "word": {
+      "scores": {
+        "matched": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6000.0
+        },
+        "pending": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 981.0
+        },
+        "overdue": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1034.0
+        },
+        "duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 520.0
+        },
+        "amount_mismatch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 471.0
+        },
+        "reversed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 467.0
+        },
+        "unknown": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 527.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10000.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10000.0
+        }
+      },
+      "order": [
+        "matched",
+        "pending",
+        "overdue",
+        "duplicate",
+        "amount_mismatch",
+        "reversed",
+        "unknown"
+      ],
+      "confusion": [
+        [
+          6000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          981,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1034,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          520,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          471,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          467,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          527
+        ]
+      ]
+    },
+    "character": {
+      "scores": {
+        "matched": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6000.0
+        },
+        "pending": {
+          "precision": 1.0,
+          "recall": 0.9938837920489296,
+          "f1-score": 0.9969325153374233,
+          "support": 981.0
+        },
+        "overdue": {
+          "precision": 0.9942307692307693,
+          "recall": 1.0,
+          "f1-score": 0.9971070395371263,
+          "support": 1034.0
+        },
+        "duplicate": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 520.0
+        },
+        "amount_mismatch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 471.0
+        },
+        "reversed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 467.0
+        },
+        "unknown": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 527.0
+        },
+        "accuracy": 0.9994,
+        "macro avg": {
+          "precision": 0.9991758241758243,
+          "recall": 0.99912625600699,
+          "f1-score": 0.9991485078392214,
+          "support": 10000.0
+        },
+        "weighted avg": {
+          "precision": 0.9994034615384615,
+          "recall": 0.9994,
+          "f1-score": 0.9993999476427402,
+          "support": 10000.0
+        }
+      },
+      "order": [
+        "matched",
+        "pending",
+        "overdue",
+        "duplicate",
+        "amount_mismatch",
+        "reversed",
+        "unknown"
+      ],
+      "confusion": [
+        [
+          6000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          975,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1034,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          520,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          471,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          467,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          527
+        ]
+      ]
+    }
+  },
+  "novel": {
+    "n": 10000,
+    "sha256": "b2a9beea4b143e7f98aaa3926f0993b95fdb76898b4ce75bc375a8649574da92",
+    "word": {
+      "scores": {
+        "matched": {
+          "precision": 0.9635542654410579,
+          "recall": 1.0,
+          "f1-score": 0.9814388961892248,
+          "support": 5975.0
+        },
+        "pending": {
+          "precision": 0.5758443045220378,
+          "recall": 1.0,
+          "f1-score": 0.7308390846349437,
+          "support": 1006.0
+        },
+        "overdue": {
+          "precision": 0.5874241588527302,
+          "recall": 1.0,
+          "f1-score": 0.7400972897845726,
+          "support": 1065.0
+        },
+        "duplicate": {
+          "precision": 1.0,
+          "recall": 0.4799196787148594,
+          "f1-score": 0.6485753052917232,
+          "support": 498.0
+        },
+        "amount_mismatch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 467.0
+        },
+        "reversed": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 473.0
+        },
+        "unknown": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 516.0
+        },
+        "accuracy": 0.8285,
+        "macro avg": {
+          "precision": 0.4466889612594037,
+          "recall": 0.49713138267355134,
+          "f1-score": 0.44299293941435197,
+          "support": 10000.0
+        },
+        "weighted avg": {
+          "precision": 0.7460142835537649,
+          "recall": 0.8285,
+          "f1-score": 0.771051563952922,
+          "support": 10000.0
+        }
+      },
+      "order": [
+        "matched",
+        "pending",
+        "overdue",
+        "duplicate",
+        "amount_mismatch",
+        "reversed",
+        "unknown"
+      ],
+      "confusion": [
+        [
+          5975,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1006,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1065,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          125,
+          134,
+          239,
+          0,
+          0,
+          0
+        ],
+        [
+          226,
+          131,
+          110,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          233,
+          240,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          264,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "paired": {
+        "both_correct": 8285,
+        "lost": 1715,
+        "gained": 0,
+        "both_wrong": 0
+      }
+    },
+    "character": {
+      "scores": {
+        "matched": {
+          "precision": 0.8896664681357951,
+          "recall": 1.0,
+          "f1-score": 0.941612166101962,
+          "support": 5975.0
+        },
+        "pending": {
+          "precision": 0.5021645021645021,
+          "recall": 0.34592445328031807,
+          "f1-score": 0.40965273690406123,
+          "support": 1006.0
+        },
+        "overdue": {
+          "precision": 0.6262341325811002,
+          "recall": 0.8338028169014085,
+          "f1-score": 0.7152637937978252,
+          "support": 1065.0
+        },
+        "duplicate": {
+          "precision": 0.23466092572658773,
+          "recall": 0.43775100401606426,
+          "f1-score": 0.3055360896986685,
+          "support": 498.0
+        },
+        "amount_mismatch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 467.0
+        },
+        "reversed": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 473.0
+        },
+        "unknown": {
+          "precision": 1.0,
+          "recall": 0.4728682170542636,
+          "f1-score": 0.6421052631578947,
+          "support": 516.0
+        },
+        "accuracy": 0.7673,
+        "macro avg": {
+          "precision": 0.46467514694399786,
+          "recall": 0.4414780701788649,
+          "f1-score": 0.4305957213800588,
+          "support": 10000.0
+        },
+        "weighted avg": {
+          "precision": 0.7120735128499578,
+          "recall": 0.7673,
+          "f1-score": 0.7283482574638803,
+          "support": 10000.0
+        }
+      },
+      "order": [
+        "matched",
+        "pending",
+        "overdue",
+        "duplicate",
+        "amount_mismatch",
+        "reversed",
+        "unknown"
+      ],
+      "confusion": [
+        [
+          5975,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          295,
+          348,
+          0,
+          363,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          0,
+          888,
+          127,
+          0,
+          0,
+          0
+        ],
+        [
+          61,
+          67,
+          152,
+          218,
+          0,
+          0,
+          0
+        ],
+        [
+          276,
+          81,
+          110,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          59,
+          63,
+          130,
+          221,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          134,
+          138,
+          0,
+          0,
+          0,
+          244
+        ]
+      ],
+      "paired": {
+        "both_correct": 7673,
+        "lost": 2319,
+        "gained": 0,
+        "both_wrong": 8
+      }
+    }
+  }
+}
