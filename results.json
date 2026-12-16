@@ -1,0 +1,265 @@
+{
+  "fedwire": {
+    "2020": {
+      "volume": 184010202,
+      "value_millions": 840483038,
+      "mean_usd": 4567589.34
+    },
+    "2021": {
+      "volume": 204490893,
+      "value_millions": 991810545,
+      "mean_usd": 4850145.31,
+      "growth_pct": {
+        "volume": 11.13,
+        "value": 18.005,
+        "mean": 6.186
+      }
+    },
+    "2022": {
+      "volume": 196052238,
+      "value_millions": 1060257294,
+      "mean_usd": 5408034.64,
+      "growth_pct": {
+        "volume": -4.127,
+        "value": 6.901,
+        "mean": 11.503
+      }
+    },
+    "2023": {
+      "volume": 193316782,
+      "value_millions": 1087195950,
+      "mean_usd": 5623908.79,
+      "growth_pct": {
+        "volume": -1.395,
+        "value": 2.541,
+        "mean": 3.992
+      }
+    },
+    "2024": {
+      "volume": 209916835,
+      "value_millions": 1133419684,
+      "mean_usd": 5399374.87,
+      "growth_pct": {
+        "volume": 8.587,
+        "value": 4.252,
+        "mean": -3.992
+      }
+    },
+    "2025": {
+      "volume": 217296700,
+      "value_millions": 1148267267,
+      "mean_usd": 5284329.06,
+      "growth_pct": {
+        "volume": 3.516,
+        "value": 1.31,
+        "mean": -2.131
+      }
+    }
+  },
+  "synthetic": {
+    "2": {
+      "amount_mismatch": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 75.0
+      },
+      "duplicate": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1-score": 0.972972972972973,
+        "support": 72.0
+      },
+      "matched": {
+        "precision": 0.9051966292134831,
+        "recall": 1.0,
+        "f1-score": 0.9502395871728714,
+        "support": 1289.0
+      },
+      "overdue": {
+        "precision": 0.9613259668508287,
+        "recall": 1.0,
+        "f1-score": 0.9802816901408451,
+        "support": 348.0
+      },
+      "pending": {
+        "precision": 0.9492753623188406,
+        "recall": 1.0,
+        "f1-score": 0.9739776951672863,
+        "support": 131.0
+      },
+      "reversed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 85.0
+      },
+      "accuracy": 0.92,
+      "macro avg": {
+        "precision": 0.6271943965726307,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6462453242423293,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 0.8469527451499127,
+        "recall": 0.92,
+        "f1-score": 0.8818209940779069,
+        "support": 2000.0
+      }
+    },
+    "3": {
+      "amount_mismatch": {
+        "precision": 0.9868421052631579,
+        "recall": 1.0,
+        "f1-score": 0.9933774834437086,
+        "support": 75.0
+      },
+      "duplicate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 72.0
+      },
+      "matched": {
+        "precision": 0.9562314540059347,
+        "recall": 1.0,
+        "f1-score": 0.9776260902540767,
+        "support": 1289.0
+      },
+      "overdue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 348.0
+      },
+      "pending": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 131.0
+      },
+      "reversed": {
+        "precision": 1.0,
+        "recall": 0.29411764705882354,
+        "f1-score": 0.45454545454545453,
+        "support": 85.0
+      },
+      "accuracy": 0.97,
+      "macro avg": {
+        "precision": 0.990512259878182,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.9042581713738733,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 0.9712977510541934,
+        "recall": 0.97,
+        "f1-score": 0.9621498526160734,
+        "support": 2000.0
+      }
+    },
+    "4": {
+      "amount_mismatch": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 75.0
+      },
+      "duplicate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 72.0
+      },
+      "matched": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1289.0
+      },
+      "overdue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 348.0
+      },
+      "pending": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 131.0
+      },
+      "reversed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 85.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2000.0
+      }
+    },
+    "6": {
+      "amount_mismatch": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 75.0
+      },
+      "duplicate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 72.0
+      },
+      "matched": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1289.0
+      },
+      "overdue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 348.0
+      },
+      "pending": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 131.0
+      },
+      "reversed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 85.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2000.0
+      }
+    }
+  }
+}
