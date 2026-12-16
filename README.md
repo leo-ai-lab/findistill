@@ -1,6 +1,8 @@
 # FinDistill
 
-[Payment note pilot](PILOT.md) • 100,000 synthetic cases, paired wording tests, CPU compression results and a proposed GPU protocol.
+[GPU pilot results](GPU_PILOT.md) • On 224 unfamiliar synthetic notes, Qwen3-4B improved from 0.204 to 0.696 macro F1 after hard-label distillation. The 1.7B student was faster but scored 0.503.
+
+[Payment note pilot](PILOT.md) • 100,000 synthetic cases, paired wording tests and CPU compression results.
 
 How much can a payments classifier shrink before it misses rare exceptions?
 

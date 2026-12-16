@@ -45,10 +45,12 @@ def run(args):
     if args.size != '14' and not targets.exists():
         raise RuntimeError("Run the 14B teacher first with matching --train")
     name = f'Qwen/Qwen3-{args.size}B'
-    tok = AutoTokenizer.from_pretrained(name, padding_side='left')
+    metrics = json.loads((ROOT / 'gpu_metrics.json').read_text())
+    revision = metrics[f'{args.size}B-base']['revision']
+    tok = AutoTokenizer.from_pretrained(name, revision=revision, padding_side='left')
     config = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
         bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=torch.bfloat16)
-    model = AutoModelForCausalLM.from_pretrained(name, device_map={'':0},
+    model = AutoModelForCausalLM.from_pretrained(name, revision=revision, device_map={'':0},
         torch_dtype=torch.bfloat16, quantization_config=config)
     ids = [tok.encode(c,add_special_tokens=False) for c in LETTERS]
     assert all(len(x)==1 for x in ids)

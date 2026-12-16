@@ -43,7 +43,9 @@ python compression.py
 
 Generated JSONL stays in generated/. The scripts overwrite their corresponding reports. The original tree experiment in research.py is separate.
 
-## GPU protocol • prepared, unexecuted
+## Original GPU protocol
+
+The [completed GPU pilot](GPU_PILOT.md) documents the tested environment, results and reproduction steps. The original plan below predates the run.
 
 Use a fresh CUDA PyTorch environment with BF16 support. The following proposed dependency ranges still need GPU validation.
 
